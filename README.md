@@ -1,1 +1,1 @@
-# pinnacle_lab_projects-java-
+Designed and implemented two Java applications—a Tic-Tac-Toe game and a Quiz system—during my internship at Pinnacle Labs, demonstrating strong fundamentals in object-oriented programming, application logic design, and user-centric interface development.
